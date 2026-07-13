@@ -55,6 +55,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 - [CensusGPT](https://censusgpt.com/) - Interface for querying US Census data using natural language.
 - [Claude Code](https://www.anthropic.com/claude-code) - Agentic coding tool that lives in your terminal.
 - [Cline](https://cline.bot/) - Autonomous coding agent that can use your CLI and editor.
+- [codex-profiles](https://github.com/Ducksss/codex-profiles) - Profile manager for separate Codex CLI homes and ChatGPT Desktop windows without copying tokens.
 - [Cosine](https://ai.cosine.sh/) - Assistant that understands your codebase for accurate generation.
 - [Cursor](https://www.cursor.sh/) - Code editor built for pair programming with a language model.
 - [Fynix](https://fynix.ai) - Assistant to help developers throughout the SDLC.
@@ -123,4 +124,3 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 ## Contributing
 
 Add new tools in **ascending order** (A–Z) within each section.
-
