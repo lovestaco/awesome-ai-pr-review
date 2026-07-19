@@ -11,6 +11,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 - [CodeReviewBot](https://codereviewbot.ai) - Code review bot that provides automated feedback on pull requests.
 - [Gito](https://github.com/Nayjest/Gito) - Reviewer for GitHub Actions or local use, compatible with any LLM and integrated with Jira/Linear.
 - [Glide](https://useglide.ai) - Structured pull request walkthroughs.
+- [lleqsnoom/xskills](https://github.com/lleqsnoom/xskills) - Agent Skills pack with x-review skill for code review against engineering principles (SOLID, KISS, DRY). Tuned for local models (<40B), zero-dependency npm package.
 - [Perfect.Codes](https://perfect.codes) - Gets your bugs fixed quickly by tech experts.
 
 ## Code Completion Tools
@@ -67,7 +68,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 - [PoorCoder](https://github.com/vgrichina/poorcoder) – Unix-style scripts to assist coding using tools like Claude, Grok, and ChatGPT.
 - [Poolside](https://poolside.ai/) - Assistant specialized in software engineering tasks.
 - [Potpie](https://potpie.ai) - Platform for creating custom engineering assistants.
-- [Replit Ghostwriter](https://replit.com/site/ghostwriter) - Embedded assistant in Replit’s IDE for suggestions and edits.
+- [Replit Ghostwriter](https://replit.com/site/ghostwriter) - Embedded assistant in Replit's IDE for suggestions and edits.
 - [Safurai](https://www.safurai.com/) - Assistant for generation, refactoring, and debugging.
 - [Sourcegraph Amp](https://ampcode.com/) - Agent that helps you build, debug, and understand code.
 - [Sourcegraph Cody](https://about.sourcegraph.com/cody) - Uses your codebase as context for search and editing workflows.
@@ -81,7 +82,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 ## Code Refactoring Tools
 
 - [Amazon Q Developer (/transform)](https://aws.amazon.com/q/developer/build/?trk=fd6bb27a-13b0-4286-8269-c7b1cfaa29f0&sc_channel=el) - Helps upgrade Java, .NET, and Cobol code.
-- [Atomist](https://atomist.com/) - Automatic code modification and refactoring via “code transformations.”
+- [Atomist](https://atomist.com/) - Automatic code modification and refactoring via "code transformations."
 - [Codiga](https://www.codiga.io/) - Refactoring, analysis, and recommendations platform.
 - [DeepCode](https://www.deepcode.ai/) - Analysis for finding bugs and suggesting improvements.
 - [JetBrains Qodana](https://www.jetbrains.com/qodana/) - Automated refactoring, security checks, and technical debt management.
@@ -123,4 +124,3 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 ## Contributing
 
 Add new tools in **ascending order** (A–Z) within each section.
-
