@@ -67,6 +67,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 - [PoorCoder](https://github.com/vgrichina/poorcoder) – Unix-style scripts to assist coding using tools like Claude, Grok, and ChatGPT.
 - [Poolside](https://poolside.ai/) - Assistant specialized in software engineering tasks.
 - [Potpie](https://potpie.ai) - Platform for creating custom engineering assistants.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Replit Ghostwriter](https://replit.com/site/ghostwriter) - Embedded assistant in Replit’s IDE for suggestions and edits.
 - [Safurai](https://www.safurai.com/) - Assistant for generation, refactoring, and debugging.
 - [Sourcegraph Amp](https://ampcode.com/) - Agent that helps you build, debug, and understand code.
